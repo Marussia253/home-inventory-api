@@ -4,7 +4,7 @@ Python 3.12, FastAPI, Pydantic и SQLite. Сервис учитывает про
 
 ## Запуск API
 
-Целевой образ после публикации в GHCR — `ghcr.io/marussia253/home-inventory-api:latest`. Требуются Docker Desktop и свободный порт 8000.
+Образ сервера в GHCR — `ghcr.io/marussia253/home-inventory-api:latest`. Требуются Docker Desktop и свободный порт 8000.
 
 ```sh
 docker pull ghcr.io/marussia253/home-inventory-api:latest
@@ -13,7 +13,7 @@ docker run --rm -p 127.0.0.1:8000:8000 -v home-inventory:/data ghcr.io/marussia2
 
 Оставьте терминал открытым. Проверьте http://localhost:8000/products. Остановка через Ctrl+C. Повторный запуск с тем же томом сохраняет базу. Без параметра -v приложение тоже работает, но новый контейнер получит другую базу. API без авторизации, используйте локальный порт.
 
-Плановые страницы проекта — [сайт](https://marussia253.github.io/home-inventory-web/) и [Swagger UI](https://marussia253.github.io/home-inventory-api/). Пока образ не опубликован, используйте локальную сборку из корня home-inventory-api.
+Страницы проекта — [сайт](https://marussia253.github.io/home-inventory-web/) и [Swagger UI](https://marussia253.github.io/home-inventory-api/). Для сборки из исходников выполните в корне home-inventory-api следующие команды.
 
 ```sh
 docker build -t home-inventory-api:course .
