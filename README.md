@@ -51,3 +51,7 @@ GET /products возвращает items, shopping и stats. PUT /products/{id} 
 ## Доставка
 
 .github/workflows/ci.yml проверяет PR и push в main через pytest и сравнение OpenAPI. В main после проверок Buildx собирает linux/arm64 и linux/amd64, отправляет теги latest и SHA в GHCR, затем Pages получает docs. Нужны Settings → Pages → GitHub Actions, публичная видимость пакета и адрес документации в About.
+
+## Проверка результата
+
+После запуска откройте [список продуктов](http://localhost:8000/products). Для пустой базы ожидаются пустые массивы items и shopping и нулевые значения в stats. В [интерфейсе](https://marussia253.github.io/home-inventory-web/) добавьте продукт и обновите JSON в браузере.
